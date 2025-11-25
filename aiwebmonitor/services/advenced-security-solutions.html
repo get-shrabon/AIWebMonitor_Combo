@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Security Solutions - AIWebMonitor</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <header class="site-header">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex-shrink-0">
+                    <a href="../index.html" class="text-2xl font-bold text-gray-900"><img class="h-12" src="../assets/img/aiwebmonitor.png" alt=""></a>
+                </div>
+
+                <nav class="nav-links hidden lg:flex items-center gap-8">
+                    <a href="../index.html" class="nav-link">Home</a>
+                    <a href="../ai-tool.html" class="nav-link">AI Tool</a>
+                    <a href="../services.html" class="nav-link active">Services</a>
+                    <a href="../pricing.html" class="nav-link">Pricing</a>
+                    <a href="../about.html" class="nav-link">About</a>
+                    <a href="../blog.html" class="nav-link">Blog</a>
+                    <a href="../contact.html" class="nav-link">Contact</a>
+                </nav>
+
+                <div class="hamburger lg:hidden" onclick="toggleMobileMenu()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+
+            <div class="mobile-menu" id="mobileMenu">
+                <nav class="flex flex-col py-4">
+                    <a href="../index.html" class="nav-link py-3 px-4 hover:bg-gray-50">Home</a>
+                    <a href="../ai-tool.html" class="nav-link py-3 px-4 hover:bg-gray-50">AI Tool</a>
+                    <a href="../services.html" class="nav-link py-3 px-4 hover:bg-gray-50 active">Services</a>
+                    <a href="../pricing.html" class="nav-link py-3 px-4 hover:bg-gray-50">Pricing</a>
+                    <a href="../about.html" class="nav-link py-3 px-4 hover:bg-gray-50">About</a>
+                    <a href="../blog.html" class="nav-link py-3 px-4 hover:bg-gray-50">Blog</a>
+                    <a href="../contact.html" class="nav-link py-3 px-4 hover:bg-gray-50">Contact</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-br from-pink-600 to-rose-600 py-20 mt-64">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="text-white">
+                <nav class="text-pink-100 mb-6">
+                    <a href="../index.html" class="hover:text-white">Home</a>
+                    <span class="mx-2">/</span>
+                    <a href="../services.html" class="hover:text-white">Services</a>
+                    <span class="mx-2">/</span>
+                    <span>Advanced Security Solutions</span>
+                </nav>
+                <h1 class="text-5xl md:text-6xl font-bold mb-6">
+                    Advanced Security Solutions
+                </h1>
+                <p class="text-xl text-pink-100 max-w-3xl mb-8">
+                    Enterprise-grade security protection powered by AI. Defend your website against sophisticated
+                    threats
+                    with multi-layered security architecture and real-time threat intelligence.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="../contact.html"
+                        class="inline-block bg-white text-pink-600 px-8 py-4 rounded-xl font-semibold hover:bg-gray-100 transition">
+                        Secure My Site
+                    </a>
+                    <a href="../pricing.html"
+                        class="inline-block border-2 border-white text-white px-8 py-4 rounded-xl font-semibold hover:bg-white hover:text-pink-600 transition">
+                        View Pricing
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Overview -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center mb-16">
+                <div>
+                    <div
+                        class="w-20 h-20 bg-gradient-to-br from-pink-500 to-rose-500 rounded-2xl flex items-center justify-center mb-6">
+                        <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                        </svg>
+                    </div>
+                    <h2 class="text-4xl font-bold text-gray-900 mb-6">Military-Grade Website Protection</h2>
+                    <p class="text-lg text-gray-600 mb-6">
+                        Cyberattacks happen every 39 seconds. Our advanced security solutions combine AI-powered threat
+                        detection, enterprise firewalls, and proactive vulnerability management to keep your website
+                        impenetrable.
+                    </p>
+                    <p class="text-lg text-gray-600">
+                        From DDoS protection to zero-day exploit prevention, we implement multiple security layers that
+                        work together to defend against even the most sophisticated attacks.
+                    </p>
+                </div>
+                <div class="bg-gradient-to-br from-pink-50 to-rose-50 rounded-2xl p-8">
+                    <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=600&h=400&fit=crop"
+                        alt="Advanced Security" class="rounded-xl shadow-lg w-full">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Security Stats -->
+    <section class="py-20 bg-gradient-to-br from-pink-50 to-rose-50">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Security by the Numbers</h2>
+                <p class="text-xl text-gray-600">Proven protection you can trust</p>
+            </div>
+
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="bg-white rounded-xl p-8 text-center shadow-md">
+                    <div class="text-5xl font-bold text-pink-600 mb-2">99.9%</div>
+                    <p class="text-gray-600 font-semibold">Threat Prevention Rate</p>
+                </div>
+                <div class="bg-white rounded-xl p-8 text-center shadow-md">
+                    <div class="text-5xl font-bold text-pink-600 mb-2">24/7</div>
+                    <p class="text-gray-600 font-semibold">Security Monitoring</p>
+                </div>
+                <div class="bg-white rounded-xl p-8 text-center shadow-md">
+                    <div class="text-5xl font-bold text-pink-600 mb-2">&lt;60s</div>
+                    <p class="text-gray-600 font-semibold">Incident Response Time</p>
+                </div>
+                <div class="bg-white rounded-xl p-8 text-center shadow-md">
+                    <div class="text-5xl font-bold text-pink-600 mb-2">Zero</div>
+                    <p class="text-gray-600 font-semibold">Successful Breaches</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Security Features -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Multi-Layered Security Architecture</h2>
+                <p class="text-xl text-gray-600">Comprehensive protection at every level</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-gray-50 rounded-xl p-8 hover:shadow-xl transition">
+                    <div class="w-12 h-12 bg-pink-100 rounded-lg flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6 text-pink-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">SSL/TLS Encryption</h3>
+                    <p class="text-gray-600">Military-grade 256-bit encryption for all data transmission. Automatic
+                        certificate management and renewal.</p>
+                </div>
+
+                <div class="bg-gray-50 rounded-xl p-8 hover:shadow-xl transition">
+                    <div class="w-12 h-12 bg-pink-100 rounded-lg flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6 text-pink-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Web Application Firewall</h3>
+                    <p class="text-gray-600">AI-powered WAF that blocks SQL injection, XSS, and other OWASP Top 10
+                        vulnerabilities in real-time.</p>
+                </div>
+
+                <div class="bg-gray-50 rounded-xl p-8 hover:shadow-xl transition">
+                    <div class="w-12 h-12 bg-pink-100 rounded-lg flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6 text-pink-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">DDoS Protection</h3>
+                    <p class="text-gray-600">Multi-gigabit DDoS mitigation protecting against volumetric, protocol, and
+                        application-layer attacks.</p>
+                </div>
+
+                <div class="bg-gray-50 rounded-xl p-8 hover:shadow-xl transition">
+                    <div class="w-12 h-12 bg-pink-100 rounded-lg flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6 text-pink-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Malware Scanning</h3>
+                    <p class="text-gray-600">Continuous deep scanning with heuristic analysis to detect and remove known
+                        and unknown malware.</p>
+                </div>
+
+                <div class="bg-gray-50 rounded-xl p-8 hover:shadow-xl transition">
+                    <div class="w-12 h-12 bg-pink-100 rounded-lg flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6 text-pink-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Intrusion Detection</h3>
+                    <p class="text-gray-600">Real-time monitoring and alerting for suspicious activities, unauthorized
+                        access attempts, and anomalies.</p>
+                </div>
+
+                <div class="bg-gray-50 rounded-xl p-8 hover:shadow-xl transition">
+                    <div class="w-12 h-12 bg-pink-100 rounded-lg flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6 text-pink-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Vulnerability Scanning</h3>
+                    <p class="text-gray-600">Automated scanning for security weaknesses with prioritized remediation
+                        recommendations.</p>
+                </div>
+
+                <div class="bg-gray-50 rounded-xl p-8 hover:shadow-xl transition">
+                    <div class="w-12 h-12 bg-pink-100 rounded-lg flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6 text-pink-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M8 7H5a2 2 0 00-2 2v9a2 2 0 002 2h14a2 2 0 002-2V9a2 2 0 00-2-2h-3m-1 4l-3 3m0 0l-3-3m3 3V4" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Secure Backups</h3>
+                    <p class="text-gray-600">Encrypted, geographically distributed backups with instant restoration
+                        capabilities.</p>
+                </div>
+
+                <div class="bg-gray-50 rounded-xl p-8 hover:shadow-xl transition">
+                    <div class="w-12 h-12 bg-pink-100 rounded-lg flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6 text-pink-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Access Control</h3>
+                    <p class="text-gray-600">Multi-factor authentication, IP whitelisting, and role-based access control
+                        for admin areas.</p>
+                </div>
+
+                <div class="bg-gray-50 rounded-xl p-8 hover:shadow-xl transition">
+                    <div class="w-12 h-12 bg-pink-100 rounded-lg flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6 text-pink-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Security Logs</h3>
+                    <p class="text-gray-600">Comprehensive logging and forensic analysis capabilities for compliance and
+                        incident investigation.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Threat Protection -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Protection Against All Threats</h2>
+                <p class="text-xl text-gray-600">Defend your website from every attack vector</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-white rounded-xl p-6 border-l-4 border-pink-600">
+                    <h3 class="text-lg font-bold text-gray-900 mb-2">SQL Injection</h3>
+                    <p class="text-gray-600 text-sm">Blocks database attacks that attempt to manipulate your data
+                        through
+                        malicious SQL queries.</p>
+                </div>
+
+                <div class="bg-white rounded-xl p-6 border-l-4 border-pink-600">
+                    <h3 class="text-lg font-bold text-gray-900 mb-2">Cross-Site Scripting (XSS)</h3>
+                    <p class="text-gray-600 text-sm">Prevents injection of malicious scripts that could compromise user
+                        sessions and data.</p>
+                </div>
+
+                <div class="bg-white rounded-xl p-6 border-l-4 border-pink-600">
+                    <h3 class="text-lg font-bold text-gray-900 mb-2">Brute Force Attacks</h3>
+                    <p class="text-gray-600 text-sm">Stops automated password cracking attempts with intelligent rate
+                        limiting and blocking.</p>
+                </div>
+
+                <div class="bg-white rounded-xl p-6 border-l-4 border-pink-600">
+                    <h3 class="text-lg font-bold text-gray-900 mb-2">Zero-Day Exploits</h3>
+                    <p class="text-gray-600 text-sm">AI-powered detection of unknown vulnerabilities before they can be
+                        exploited.</p>
+                </div>
+
+                <div class="bg-white rounded-xl p-6 border-l-4 border-pink-600">
+                    <h3 class="text-lg font-bold text-gray-900 mb-2">Ransomware</h3>
+                    <p class="text-gray-600 text-sm">Multi-layered protection against file encryption attacks with
+                        instant
+                        backup restoration.</p>
+                </div>
+
+                <div class="bg-white rounded-xl p-6 border-l-4 border-pink-600">
+                    <h3 class="text-lg font-bold text-gray-900 mb-2">Bot Attacks</h3>
+                    <p class="text-gray-600 text-sm">Advanced bot detection distinguishing legitimate crawlers from
+                        malicious automated traffic.</p>
+                </div>
+
+                <div class="bg-white rounded-xl p-6 border-l-4 border-pink-600">
+                    <h3 class="text-lg font-bold text-gray-900 mb-2">Phishing</h3>
+                    <p class="text-gray-600 text-sm">Protection against domain spoofing and fraudulent pages that
+                        impersonate your site.</p>
+                </div>
+
+                <div class="bg-white rounded-xl p-6 border-l-4 border-pink-600">
+                    <h3 class="text-lg font-bold text-gray-900 mb-2">Data Breaches</h3>
+                    <p class="text-gray-600 text-sm">Encryption and access controls preventing unauthorized access to
+                        sensitive information.</p>
+                </div>
+
+                <div class="bg-white rounded-xl p-6 border-l-4 border-pink-600">
+                    <h3 class="text-lg font-bold text-gray-900 mb-2">Man-in-the-Middle</h3>
+                    <p class="text-gray-600 text-sm">End-to-end encryption ensuring secure communication between users
+                        and
+                        your server.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Security Process -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Our Security Implementation Process</h2>
+                <p class="text-xl text-gray-600">Systematic approach to comprehensive protection</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <div
+                        class="w-16 h-16 bg-gradient-to-br from-pink-500 to-rose-500 rounded-full flex items-center justify-center text-white text-2xl font-bold mx-auto mb-4">
+                        1
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Security Audit</h3>
+                    <p class="text-gray-600">Comprehensive assessment of your current security posture and
+                        vulnerabilities.</p>
+                </div>
+
+                <div class="text-center">
+                    <div
+                        class="w-16 h-16 bg-gradient-to-br from-pink-500 to-rose-500 rounded-full flex items-center justify-center text-white text-2xl font-bold mx-auto mb-4">
+                        2
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Implementation</h3>
+                    <p class="text-gray-600">Deploy multi-layered security solutions with zero downtime and minimal
+                        disruption.</p>
+                </div>
+
+                <div class="text-center">
+                    <div
+                        class="w-16 h-16 bg-gradient-to-br from-pink-500 to-rose-500 rounded-full flex items-center justify-center text-white text-2xl font-bold mx-auto mb-4">
+                        3
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Monitoring</h3>
+                    <p class="text-gray-600">24/7 real-time threat monitoring with immediate response to security
+                        incidents.</p>
+                </div>
+
+                <div class="text-center">
+                    <div
+                        class="w-16 h-16 bg-gradient-to-br from-pink-500 to-rose-500 rounded-full flex items-center justify-center text-white text-2xl font-bold mx-auto mb-4">
+                        4
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Optimization</h3>
+                    <p class="text-gray-600">Continuous improvement based on emerging threats and security intelligence.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Compliance Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Compliance & Standards</h2>
+                <p class="text-xl text-gray-600">Meeting industry requirements and best practices</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-white rounded-xl p-8 text-center shadow-md">
+                    <div class="text-3xl font-bold text-pink-600 mb-3">PCI DSS</div>
+                    <p class="text-gray-600">Payment Card Industry Data Security Standard compliance</p>
+                </div>
+
+                <div class="bg-white rounded-xl p-8 text-center shadow-md">
+                    <div class="text-3xl font-bold text-pink-600 mb-3">GDPR</div>
+                    <p class="text-gray-600">General Data Protection Regulation compliant security</p>
+                </div>
+
+                <div class="bg-white rounded-xl p-8 text-center shadow-md">
+                    <div class="text-3xl font-bold text-pink-600 mb-3">HIPAA</div>
+                    <p class="text-gray-600">Healthcare data protection and privacy compliance</p>
+                </div>
+
+                <div class="bg-white rounded-xl p-8 text-center shadow-md">
+                    <div class="text-3xl font-bold text-pink-600 mb-3">SOC 2</div>
+                    <p class="text-gray-600">Service Organization Control Type 2 certified</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing CTA -->
+    <section class="py-20 bg-gradient-to-br from-pink-600 to-rose-600">
+        <div class="max-w-4xl mx-auto px-6 lg:px-8 text-center">
+            <h2 class="text-4xl md:text-5xl font-bold text-white mb-6">
+                Protect Your Website Today
+            </h2>
+            <p class="text-xl text-pink-100 mb-8">
+                Don't wait for a security breach. Get enterprise-grade protection starting at just $29/month.
+            </p>
+            <div class="flex flex-wrap gap-4 justify-center">
+                <a href="../pricing.html"
+                    class="inline-block bg-white text-pink-600 px-8 py-4 rounded-xl font-semibold hover:bg-gray-100 transition">
+                    View Pricing Plans
+                </a>
+                <a href="../contact.html"
+                    class="inline-block border-2 border-white text-white px-8 py-4 rounded-xl font-semibold hover:bg-white hover:text-pink-600 transition">
+                    Contact Sales
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-12">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <h3 class="text-white text-xl font-bold mb-4">AIWebMonitor</h3>
+                    <p class="text-gray-400">AI-powered website monitoring and management for modern businesses.</p>
+                </div>
+                <div>
+                    <h4 class="text-white font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="../index.html" class="hover:text-white transition">Home</a></li>
+                        <li><a href="../services.html" class="hover:text-white transition">Services</a></li>
+                        <li><a href="../pricing.html" class="hover:text-white transition">Pricing</a></li>
+                        <li><a href="../about.html" class="hover:text-white transition">About</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-semibold mb-4">Services</h4>
+                    <ul class="space-y-2">
+                        <li><a href="website-development.html" class="hover:text-white transition">Website
+                                Development</a></li>
+                        <li><a href="security-maintenance.html" class="hover:text-white transition">Security &
+                                Maintenance</a></li>
+                        <li><a href="technical-support.html" class="hover:text-white transition">Technical Support</a>
+                        </li>
+                        <li><a href="performance-optimization.html" class="hover:text-white transition">Performance
+                                Optimization</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-semibold mb-4">Company</h4>
+                    <ul class="space-y-2">
+                        <li><a href="../blog.html" class="hover:text-white transition">Blog</a></li>
+                        <li><a href="../contact.html" class="hover:text-white transition">Contact</a></li>
+                        <li><a href="#" class="hover:text-white transition">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-white transition">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 text-center">
+                <p>&copy; 2024 AIWebMonitor. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../assets/js/script.js"></script>
+</body>
+
+</html>

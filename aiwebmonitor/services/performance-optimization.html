@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Performance Optimization - AIWebMonitor</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <header class="site-header">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex-shrink-0">
+                    <a href="../index.html" class="text-2xl font-bold text-gray-900"><img class="h-12" src="../assets/img/aiwebmonitor.png" alt=""></a>
+                </div>
+
+                <nav class="nav-links hidden lg:flex items-center gap-8">
+                    <a href="../index.html" class="nav-link">Home</a>
+                    <a href="../ai-tool.html" class="nav-link">AI Tool</a>
+                    <a href="../services.html" class="nav-link active">Services</a>
+                    <a href="../pricing.html" class="nav-link">Pricing</a>
+                    <a href="../about.html" class="nav-link">About</a>
+                    <a href="../blog.html" class="nav-link">Blog</a>
+                    <a href="../contact.html" class="nav-link">Contact</a>
+                </nav>
+
+                <div class="hamburger lg:hidden" onclick="toggleMobileMenu()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+
+            <div class="mobile-menu" id="mobileMenu">
+                <nav class="flex flex-col py-4">
+                    <a href="../index.html" class="nav-link py-3 px-4 hover:bg-gray-50">Home</a>
+                    <a href="../ai-tool.html" class="nav-link py-3 px-4 hover:bg-gray-50">AI Tool</a>
+                    <a href="../services.html" class="nav-link py-3 px-4 hover:bg-gray-50 active">Services</a>
+                    <a href="../pricing.html" class="nav-link py-3 px-4 hover:bg-gray-50">Pricing</a>
+                    <a href="../about.html" class="nav-link py-3 px-4 hover:bg-gray-50">About</a>
+                    <a href="../blog.html" class="nav-link py-3 px-4 hover:bg-gray-50">Blog</a>
+                    <a href="../contact.html" class="nav-link py-3 px-4 hover:bg-gray-50">Contact</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-br from-orange-600 to-red-600 py-20 mt-64">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="text-white">
+                <nav class="text-orange-100 mb-6">
+                    <a href="../index.html" class="hover:text-white">Home</a>
+                    <span class="mx-2">/</span>
+                    <a href="../services.html" class="hover:text-white">Services</a>
+                    <span class="mx-2">/</span>
+                    <span>Performance Optimization</span>
+                </nav>
+                <h1 class="text-5xl md:text-6xl font-bold mb-6">
+                    Performance Optimization
+                </h1>
+                <p class="text-xl text-orange-100 max-w-3xl mb-8">
+                    Supercharge your website's speed and performance with AI-driven optimization. Convert more visitors
+                    with lightning-fast load times and seamless user experiences.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="../contact.html"
+                        class="inline-block bg-white text-orange-600 px-8 py-4 rounded-xl font-semibold hover:bg-gray-100 transition">
+                        Optimize My Site
+                    </a>
+                    <a href="../pricing.html"
+                        class="inline-block border-2 border-white text-white px-8 py-4 rounded-xl font-semibold hover:bg-white hover:text-orange-600 transition">
+                        View Pricing
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Overview -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center mb-16">
+                <div>
+                    <div
+                        class="w-20 h-20 bg-gradient-to-br from-orange-500 to-red-500 rounded-2xl flex items-center justify-center mb-6">
+                        <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M13 10V3L4 14h7v7l9-11h-7z" />
+                        </svg>
+                    </div>
+                    <h2 class="text-4xl font-bold text-gray-900 mb-6">Speed Matters for Success</h2>
+                    <p class="text-lg text-gray-600 mb-6">
+                        A 1-second delay in page load time can reduce conversions by 7%. Our AI-powered optimization
+                        ensures your website loads in under 2 seconds, keeping visitors engaged and boosting your bottom
+                        line.
+                    </p>
+                    <p class="text-lg text-gray-600">
+                        From image compression to code minification, we handle every aspect of performance optimization,
+                        delivering measurable improvements in speed, SEO rankings, and user satisfaction.
+                    </p>
+                </div>
+                <div class="bg-gradient-to-br from-orange-50 to-red-50 rounded-2xl p-8">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop"
+                        alt="Performance Optimization" class="rounded-xl shadow-lg w-full">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Performance Stats -->
+    <section class="py-20 bg-gradient-to-br from-orange-50 to-red-50">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Performance Impact</h2>
+                <p class="text-xl text-gray-600">Real-world results from our optimization services</p>
+            </div>
+
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="bg-white rounded-xl p-8 text-center shadow-md">
+                    <div class="text-5xl font-bold text-orange-600 mb-2">70%</div>
+                    <p class="text-gray-600 font-semibold">Faster Load Times</p>
+                </div>
+                <div class="bg-white rounded-xl p-8 text-center shadow-md">
+                    <div class="text-5xl font-bold text-orange-600 mb-2">45%</div>
+                    <p class="text-gray-600 font-semibold">Higher Conversions</p>
+                </div>
+                <div class="bg-white rounded-xl p-8 text-center shadow-md">
+                    <div class="text-5xl font-bold text-orange-600 mb-2">60%</div>
+                    <p class="text-gray-600 font-semibold">Reduced Bounce Rate</p>
+                </div>
+                <div class="bg-white rounded-xl p-8 text-center shadow-md">
+                    <div class="text-5xl font-bold text-orange-600 mb-2">80%</div>
+                    <p class="text-gray-600 font-semibold">Better Core Web Vitals</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Optimization Services -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Comprehensive Optimization</h2>
+                <p class="text-xl text-gray-600">Every aspect of your website fine-tuned for peak performance</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-gray-50 rounded-xl p-8 hover:shadow-xl transition">
+                    <div class="w-12 h-12 bg-orange-100 rounded-lg flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6 text-orange-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Image Optimization</h3>
+                    <p class="text-gray-600">Automatic compression, WebP conversion, and lazy loading for all images
+                        without quality loss.</p>
+                </div>
+
+                <div class="bg-gray-50 rounded-xl p-8 hover:shadow-xl transition">
+                    <div class="w-12 h-12 bg-orange-100 rounded-lg flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6 text-orange-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Code Minification</h3>
+                    <p class="text-gray-600">Minify and compress HTML, CSS, and JavaScript files to reduce file sizes
+                        by up to 70%.</p>
+                </div>
+
+                <div class="bg-gray-50 rounded-xl p-8 hover:shadow-xl transition">
+                    <div class="w-12 h-12 bg-orange-100 rounded-lg flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6 text-orange-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">CDN Integration</h3>
+                    <p class="text-gray-600">Distribute content across global servers for faster delivery to users
+                        worldwide.</p>
+                </div>
+
+                <div class="bg-gray-50 rounded-xl p-8 hover:shadow-xl transition">
+                    <div class="w-12 h-12 bg-orange-100 rounded-lg flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6 text-orange-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4m0 5c0 2.21-3.582 4-8 4s-8-1.79-8-4" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Database Optimization</h3>
+                    <p class="text-gray-600">Clean, optimize, and index your database for faster query execution and
+                        reduced server load.</p>
+                </div>
+
+                <div class="bg-gray-50 rounded-xl p-8 hover:shadow-xl transition">
+                    <div class="w-12 h-12 bg-orange-100 rounded-lg flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6 text-orange-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2v-4a2 2 0 00-2-2m-2-4h.01M17 16h.01" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Caching Strategy</h3>
+                    <p class="text-gray-600">Implement browser caching, server-side caching, and object caching for
+                        instant page loads.</p>
+                </div>
+
+                <div class="bg-gray-50 rounded-xl p-8 hover:shadow-xl transition">
+                    <div class="w-12 h-12 bg-orange-100 rounded-lg flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6 text-orange-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Mobile Optimization</h3>
+                    <p class="text-gray-600">Optimize for mobile devices with adaptive images and mobile-first loading
+                        strategies.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Web Vitals -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Core Web Vitals Optimization</h2>
+                <p class="text-xl text-gray-600">Meet Google's performance standards for better rankings</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-xl p-8 shadow-md">
+                    <div class="flex items-center justify-between mb-6">
+                        <h3 class="text-2xl font-bold text-gray-900">LCP</h3>
+                        <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center">
+                            <svg class="w-8 h-8 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                        </div>
+                    </div>
+                    <h4 class="text-lg font-semibold text-gray-900 mb-3">Largest Contentful Paint</h4>
+                    <p class="text-gray-600 mb-4">Measures loading performance. We optimize to achieve LCP under 2.5
+                        seconds.</p>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li class="flex items-start">
+                            <span class="text-orange-600 mr-2">•</span>
+                            <span>Image optimization</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-orange-600 mr-2">•</span>
+                            <span>Server response time</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-orange-600 mr-2">•</span>
+                            <span>Resource load time</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="bg-white rounded-xl p-8 shadow-md">
+                    <div class="flex items-center justify-between mb-6">
+                        <h3 class="text-2xl font-bold text-gray-900">FID</h3>
+                        <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center">
+                            <svg class="w-8 h-8 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                        </div>
+                    </div>
+                    <h4 class="text-lg font-semibold text-gray-900 mb-3">First Input Delay</h4>
+                    <p class="text-gray-600 mb-4">Measures interactivity. We ensure FID stays under 100 milliseconds for
+                        instant response.</p>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li class="flex items-start">
+                            <span class="text-orange-600 mr-2">•</span>
+                            <span>JavaScript optimization</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-orange-600 mr-2">•</span>
+                            <span>Third-party script control</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-orange-600 mr-2">•</span>
+                            <span>Main thread work reduction</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="bg-white rounded-xl p-8 shadow-md">
+                    <div class="flex items-center justify-between mb-6">
+                        <h3 class="text-2xl font-bold text-gray-900">CLS</h3>
+                        <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center">
+                            <svg class="w-8 h-8 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                        </div>
+                    </div>
+                    <h4 class="text-lg font-semibold text-gray-900 mb-3">Cumulative Layout Shift</h4>
+                    <p class="text-gray-600 mb-4">Measures visual stability. We maintain CLS below 0.1 to prevent
+                        annoying layout shifts.</p>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li class="flex items-start">
+                            <span class="text-orange-600 mr-2">•</span>
+                            <span>Image dimension setting</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-orange-600 mr-2">•</span>
+                            <span>Ad space reservation</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-orange-600 mr-2">•</span>
+                            <span>Font loading optimization</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Optimization Process -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Our Optimization Process</h2>
+                <p class="text-xl text-gray-600">Systematic approach to maximum performance</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <div
+                        class="w-16 h-16 bg-gradient-to-br from-orange-500 to-red-500 rounded-full flex items-center justify-center text-white text-2xl font-bold mx-auto mb-4">
+                        1
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Audit & Analysis</h3>
+                    <p class="text-gray-600">Comprehensive performance audit to identify bottlenecks and opportunities.
+                    </p>
+                </div>
+
+                <div class="text-center">
+                    <div
+                        class="w-16 h-16 bg-gradient-to-br from-orange-500 to-red-500 rounded-full flex items-center justify-center text-white text-2xl font-bold mx-auto mb-4">
+                        2
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Implementation</h3>
+                    <p class="text-gray-600">Apply optimizations systematically with thorough testing at each stage.</p>
+                </div>
+
+                <div class="text-center">
+                    <div
+                        class="w-16 h-16 bg-gradient-to-br from-orange-500 to-red-500 rounded-full flex items-center justify-center text-white text-2xl font-bold mx-auto mb-4">
+                        3
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Testing</h3>
+                    <p class="text-gray-600">Rigorous testing across devices, browsers, and connection speeds.</p>
+                </div>
+
+                <div class="text-center">
+                    <div
+                        class="w-16 h-16 bg-gradient-to-br from-orange-500 to-red-500 rounded-full flex items-center justify-center text-white text-2xl font-bold mx-auto mb-4">
+                        4
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Monitoring</h3>
+                    <p class="text-gray-600">Continuous monitoring and fine-tuning to maintain peak performance.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Before/After Comparison -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Real Results</h2>
+                <p class="text-xl text-gray-600">See the difference optimization makes</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+                <div class="bg-white rounded-xl p-8 shadow-md">
+                    <div class="text-center mb-6">
+                        <span class="inline-block bg-red-100 text-red-600 px-4 py-2 rounded-lg font-semibold">Before
+                            Optimization</span>
+                    </div>
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-center">
+                            <span class="text-gray-700">Load Time:</span>
+                            <span class="text-2xl font-bold text-red-600">8.5s</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-gray-700">Page Size:</span>
+                            <span class="text-2xl font-bold text-red-600">12MB</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-gray-700">Requests:</span>
+                            <span class="text-2xl font-bold text-red-600">156</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-gray-700">Performance Score:</span>
+                            <span class="text-2xl font-bold text-red-600">42/100</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl p-8 shadow-md border-2 border-green-500">
+                    <div class="text-center mb-6">
+                        <span class="inline-block bg-green-100 text-green-600 px-4 py-2 rounded-lg font-semibold">After
+                            Optimization</span>
+                    </div>
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-center">
+                            <span class="text-gray-700">Load Time:</span>
+                            <span class="text-2xl font-bold text-green-600">1.8s</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-gray-700">Page Size:</span>
+                            <span class="text-2xl font-bold text-green-600">2.1MB</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-gray-700">Requests:</span>
+                            <span class="text-2xl font-bold text-green-600">38</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-gray-700">Performance Score:</span>
+                            <span class="text-2xl font-bold text-green-600">96/100</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing CTA -->
+    <section class="py-20 bg-gradient-to-br from-orange-600 to-red-600">
+        <div class="max-w-4xl mx-auto px-6 lg:px-8 text-center">
+            <h2 class="text-4xl md:text-5xl font-bold text-white mb-6">
+                Boost Your Website Performance Today
+            </h2>
+            <p class="text-xl text-orange-100 mb-8">
+                Don't lose customers to slow load times. Get professional optimization starting at just $29/month.
+            </p>
+            <div class="flex flex-wrap gap-4 justify-center">
+                <a href="../pricing.html"
+                    class="inline-block bg-white text-orange-600 px-8 py-4 rounded-xl font-semibold hover:bg-gray-100 transition">
+                    View Pricing Plans
+                </a>
+                <a href="../contact.html"
+                    class="inline-block border-2 border-white text-white px-8 py-4 rounded-xl font-semibold hover:bg-white hover:text-orange-600 transition">
+                    Contact Sales
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-12">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <h3 class="text-white text-xl font-bold mb-4">AIWebMonitor</h3>
+                    <p class="text-gray-400">AI-powered website monitoring and management for modern businesses.</p>
+                </div>
+                <div>
+                    <h4 class="text-white font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="../index.html" class="hover:text-white transition">Home</a></li>
+                        <li><a href="../services.html" class="hover:text-white transition">Services</a></li>
+                        <li><a href="../pricing.html" class="hover:text-white transition">Pricing</a></li>
+                        <li><a href="../about.html" class="hover:text-white transition">About</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-semibold mb-4">Services</h4>
+                    <ul class="space-y-2">
+                        <li><a href="website-development.html" class="hover:text-white transition">Website
+                                Development</a></li>
+                        <li><a href="security-maintenance.html" class="hover:text-white transition">Security &
+                                Maintenance</a></li>
+                        <li><a href="technical-support.html" class="hover:text-white transition">Technical Support</a>
+                        </li>
+                        <li><a href="performance-optimization.html" class="hover:text-white transition">Performance
+                                Optimization</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-semibold mb-4">Company</h4>
+                    <ul class="space-y-2">
+                        <li><a href="../blog.html" class="hover:text-white transition">Blog</a></li>
+                        <li><a href="../contact.html" class="hover:text-white transition">Contact</a></li>
+                        <li><a href="#" class="hover:text-white transition">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-white transition">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 text-center">
+                <p>&copy; 2024 AIWebMonitor. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../assets/js/script.js"></script>
+</body>
+
+</html>
